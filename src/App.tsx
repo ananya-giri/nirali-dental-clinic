@@ -414,7 +414,6 @@ export default function App() {
         <span>Dr. Nirali Dental Clinic &amp; Implant Centre · Ambawadi, Ahmedabad</span>
         <span>Get Patients · Grow Trust · Manage Seamlessly</span>
         <span className="socials">
-          <a aria-label="Instagram" href="https://www.instagram.com/" target="_blank" rel="noreferrer">◎</a>
           <a aria-label="Facebook" href="https://www.facebook.com/" target="_blank" rel="noreferrer">f</a>
           <a aria-label="WhatsApp" href={BOOK} target="_blank" rel="noreferrer">✆</a>
           <a aria-label="Directions" href="https://www.google.com/maps/search/?api=1&query=Dr.+Nirali+Dental+Clinic+%26+Implant+Centre+Ambawadi+Ahmedabad" target="_blank" rel="noreferrer">⌖</a>
